@@ -1,0 +1,42 @@
+name: reels-autopilot
+# Keeps instagram/schedule.json filled with one "Guess it!" Reel a day for the next 7 days.
+# Turn it off with "autopilot": false in reels/bank.json.
+on:
+  schedule:
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "how many days ahead to fill"
+        default: "7"
+      dry_run:
+        description: "true = only print the plan"
+        default: "false"
+permissions:
+  contents: write
+concurrency:
+  group: reels-autopilot
+  cancel-in-progress: false
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install renderer
+        run: |
+          pip install playwright numpy
+          python -m playwright install --with-deps chromium
+          which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Fill the schedule
+        run: |
+          if [ "${{ github.event.inputs.dry_run }}" = "true" ]; then extra=--dry-run; else extra=; fi
+          python scripts/reels_autopilot.py --days "${{ github.event.inputs.days || '7' }}" $extra
+      - name: Save
+        run: |
+          git config user.name twk-bot && git config user.email bot@users.noreply.github.com
+          git add instagram reels
+          if ! git diff --cached --quiet; then git commit -m "reels autopilot: schedule new reels" && git pull --rebase origin main && git push origin HEAD:main; fi

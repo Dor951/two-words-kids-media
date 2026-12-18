@@ -1,0 +1,32 @@
+[
+ {
+  "id": "guess-xmas-es-snowman",
+  "lang": "Spanish",
+  "kind": "seasonal",
+  "date": "2026-12-19"
+ },
+ {
+  "id": "guess-xmas-es-bell",
+  "lang": "Spanish",
+  "kind": "seasonal",
+  "date": "2026-12-21"
+ },
+ {
+  "id": "guess-xmas-es-snowflake",
+  "lang": "Spanish",
+  "kind": "seasonal",
+  "date": "2026-12-23"
+ },
+ {
+  "id": "guess-xmas-es-candle",
+  "lang": "Spanish",
+  "kind": "seasonal",
+  "date": "2026-12-24"
+ },
+ {
+  "id": "guess-he-circle",
+  "lang": "Hebrew",
+  "kind": "evergreen",
+  "date": "2026-12-25"
+ }
+]

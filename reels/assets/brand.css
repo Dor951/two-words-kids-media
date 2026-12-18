@@ -1,0 +1,56 @@
+/* Two Words Kids — shared brand styles for every product */
+@font-face { font-family: "Fredoka"; font-weight: 400; src: url("fonts/fredoka-latin-400-normal.woff2"); unicode-range: U+0000-024F, U+2000-206F, U+2190-21FF; }
+@font-face { font-family: "Fredoka"; font-weight: 500; src: url("fonts/fredoka-latin-500-normal.woff2"); unicode-range: U+0000-024F, U+2000-206F, U+2190-21FF; }
+@font-face { font-family: "Fredoka"; font-weight: 600; src: url("fonts/fredoka-latin-600-normal.woff2"); unicode-range: U+0000-024F, U+2000-206F, U+2190-21FF; }
+@font-face { font-family: "Fredoka"; font-weight: 700; src: url("fonts/fredoka-latin-700-normal.woff2"); unicode-range: U+0000-024F, U+2000-206F, U+2190-21FF; }
+@font-face { font-family: "Fredoka"; font-weight: 400; src: url("fonts/fredoka-hebrew-400-normal.woff2"); unicode-range: U+0590-05FF, U+FB1D-FB4F; }
+@font-face { font-family: "Fredoka"; font-weight: 500; src: url("fonts/fredoka-hebrew-500-normal.woff2"); unicode-range: U+0590-05FF, U+FB1D-FB4F; }
+@font-face { font-family: "Fredoka"; font-weight: 600; src: url("fonts/fredoka-hebrew-600-normal.woff2"); unicode-range: U+0590-05FF, U+FB1D-FB4F; }
+@font-face { font-family: "Fredoka"; font-weight: 700; src: url("fonts/fredoka-hebrew-700-normal.woff2"); unicode-range: U+0590-05FF, U+FB1D-FB4F; }
+@font-face { font-family: "Rubik"; font-weight: 400; src: url("fonts/rubik-latin-400-normal.woff2"); unicode-range: U+0000-024F, U+2000-206F; }
+@font-face { font-family: "Rubik"; font-weight: 500; src: url("fonts/rubik-latin-500-normal.woff2"); unicode-range: U+0000-024F, U+2000-206F; }
+@font-face { font-family: "Rubik"; font-weight: 700; src: url("fonts/rubik-latin-700-normal.woff2"); unicode-range: U+0000-024F, U+2000-206F; }
+@font-face { font-family: "Rubik"; font-weight: 400; src: url("fonts/rubik-hebrew-400-normal.woff2"); unicode-range: U+0590-05FF, U+FB1D-FB4F; }
+@font-face { font-family: "Rubik"; font-weight: 500; src: url("fonts/rubik-hebrew-500-normal.woff2"); unicode-range: U+0590-05FF, U+FB1D-FB4F; }
+@font-face { font-family: "Rubik"; font-weight: 700; src: url("fonts/rubik-hebrew-700-normal.woff2"); unicode-range: U+0590-05FF, U+FB1D-FB4F; }
+
+:root {
+  --navy: #1F2B4D;
+  --ink: #2A2E45;
+  --muted: #6B7090;
+  --gold: #F2B640;
+  --gold-deep: #D99A1E;
+  --sky: #8EC3E6;
+  --sky-deep: #5E9FCC;
+  --coral: #EE7C5C;
+  --dough: #E9A55A;
+  --cream: #FFF8EC;
+  --sky-soft: #E6F1FA;
+
+  /* illustration slots (overridden to white on colouring pages) */
+  --c1: var(--sky); --c1d: var(--sky-deep); --c2: var(--coral);
+  --cg: var(--gold); --cgd: var(--gold-deep); --flame: var(--gold); --flame2: #FFE7A3;
+  --candle: var(--sky); --dough-c: var(--dough);
+  --line: var(--navy); --sw: 2.6px;
+}
+.outline { --c1:#fff; --c1d:#fff; --c2:#fff; --cg:#fff; --cgd:#fff; --flame:#fff; --flame2:#fff; --candle:#fff; --dough-c:#fff; --line:#1d1d1d; }
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { background: #fff; color: var(--ink); font-family: "Rubik", sans-serif; }
+@page { size: 8.5in 11in; margin: 0; }
+.page { width: var(--pw); height: var(--ph); position: relative; overflow: hidden; page-break-after: always; break-after: page; padding: 0.6in 0.65in 0.55in; display: flex; flex-direction: column; }
+.page:last-child { page-break-after: auto; break-after: auto; }
+.he { font-family: "Fredoka", sans-serif; direction: rtl; unicode-bidi: isolate; }
+h1, h2, .display { font-family: "Fredoka", sans-serif; color: var(--navy); }
+svg use, svg .ill { stroke: var(--line); stroke-width: var(--sw); stroke-linejoin: round; stroke-linecap: round; }
+
+.page-head { text-align: center; margin-bottom: 0.25in; }
+.page-head h2 { font-size: 34pt; font-weight: 600; line-height: 1.05; }
+.page-head .he { display: block; font-size: 24pt; font-weight: 500; color: var(--sky-deep); margin-top: 4pt; }
+.page-head p { font-size: 12.5pt; color: var(--muted); margin-top: 8pt; }
+.page-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; font-size: 9pt; color: var(--muted); padding-top: 10pt; }
+.brandmark { font-family: "Fredoka", sans-serif; font-weight: 600; color: var(--navy); font-size: 11pt; display: flex; align-items: center; gap: 6pt; }
+.brandmark .dot { width: 1.45em; height: 1.25em; display: inline-block; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 34'%3E%3Cpath d='M15 1.5h19a5 5 0 0 1 5 5v9a5 5 0 0 1-5 5h-1.5l1.5 6-7-6H15a5 5 0 0 1-5-5v-9a5 5 0 0 1 5-5z' fill='%238EC3E6' stroke='%231F2B4D' stroke-width='1.6' stroke-linejoin='round'/%3E%3Cpath d='M6 9.5h17a5 5 0 0 1 5 5v8a5 5 0 0 1-5 5H13.5l-7 5.5 1.5-5.5H6a5 5 0 0 1-5-5v-8a5 5 0 0 1 5-5z' fill='%23F2B640' stroke='%231F2B4D' stroke-width='1.6' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat; }
+
+/* page size: set by build.py (letter default) */
+:root { --pw: 8.5in; --ph: 11in; }
