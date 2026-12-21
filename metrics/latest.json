@@ -1,9 +1,9 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "instagram": {
   "username": "twowordskids",
   "followers_count": 0,
-  "media_count": 16,
+  "media_count": 17,
   "posts": [
    {
     "id": "reel-hanukkah-ner",
@@ -201,8 +201,21 @@
     "permalink": "https://www.instagram.com/reel/DhJKEknuwVy/",
     "likes": 0,
     "comments": 0,
-    "views": 27,
-    "reach": 24,
+    "views": 28,
+    "reach": 25,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   },
+   {
+    "id": "reel-christmas-sapin",
+    "type": "reel",
+    "posted": "2026-12-20",
+    "permalink": "https://www.instagram.com/reel/DhLxPc7BVcA/",
+    "likes": 0,
+    "comments": 0,
+    "views": 11,
+    "reach": 8,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -212,8 +225,32 @@
  "etsy": {
   "sales_total": 1,
   "shop_favorites": 0,
-  "active_listings": 12,
+  "active_listings": 16,
   "listings": [
+   {
+    "listing_id": 4644950630,
+    "title": "Purim Activities for Kids, Hebrew English Printable Pack, Mi",
+    "views": 2,
+    "favorites": 0
+   },
+   {
+    "listing_id": 4644958325,
+    "title": "Spanish Valentine Cards for Kids Classroom, Bilingual Spanis",
+    "views": 1,
+    "favorites": 0
+   },
+   {
+    "listing_id": 4644957545,
+    "title": "French Valentines Day Activities for Kids, Bilingual French ",
+    "views": 2,
+    "favorites": 0
+   },
+   {
+    "listing_id": 4644956625,
+    "title": "Spanish Valentines Day Activities for Kids, Bilingual Spanis",
+    "views": 2,
+    "favorites": 0
+   },
    {
     "listing_id": 4621791614,
     "title": "Happy Hanukkah Poster Printable, Hebrew English Hanukkah Wal",
