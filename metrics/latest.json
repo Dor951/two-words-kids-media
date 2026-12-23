@@ -1,9 +1,9 @@
 {
- "date": "2026-12-22",
+ "date": "2026-12-23",
  "instagram": {
   "username": "twowordskids",
   "followers_count": 0,
-  "media_count": 18,
+  "media_count": 19,
   "posts": [
    {
     "id": "reel-hanukkah-ner",
@@ -227,7 +227,20 @@
     "permalink": "https://www.instagram.com/reel/DhOqc6ziPkn/",
     "likes": 0,
     "comments": 0,
-    "views": 6,
+    "views": 7,
+    "reach": 6,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   },
+   {
+    "id": "reel-christmas-cloche",
+    "type": "reel",
+    "posted": "2026-12-22",
+    "permalink": "https://www.instagram.com/reel/DhREDQ7hUGV/",
+    "likes": 0,
+    "comments": 0,
+    "views": 5,
     "reach": 5,
     "saved": 0,
     "shares": 0,
@@ -249,7 +262,7 @@
    {
     "listing_id": 4644958325,
     "title": "Spanish Valentine Cards for Kids Classroom, Bilingual Spanis",
-    "views": 1,
+    "views": 2,
     "favorites": 0
    },
    {
