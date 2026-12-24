@@ -1,9 +1,9 @@
 {
- "date": "2026-12-23",
+ "date": "2026-12-24",
  "instagram": {
   "username": "twowordskids",
   "followers_count": 0,
-  "media_count": 19,
+  "media_count": 20,
   "posts": [
    {
     "id": "reel-hanukkah-ner",
@@ -240,8 +240,21 @@
     "permalink": "https://www.instagram.com/reel/DhREDQ7hUGV/",
     "likes": 0,
     "comments": 0,
-    "views": 5,
-    "reach": 5,
+    "views": 6,
+    "reach": 6,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   },
+   {
+    "id": "reel-guess-xmas-es-snowflake",
+    "type": "reel",
+    "posted": "2026-12-23",
+    "permalink": "https://www.instagram.com/reel/DhTo815hA9V/",
+    "likes": 0,
+    "comments": 0,
+    "views": 4,
+    "reach": 4,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
