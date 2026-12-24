@@ -52,5 +52,11 @@
   "lang": "Hebrew",
   "kind": "evergreen",
   "date": "2026-12-29"
+ },
+ {
+  "id": "guess-es-triangle",
+  "lang": "Spanish",
+  "kind": "evergreen",
+  "date": "2026-12-30"
  }
 ]
