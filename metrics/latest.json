@@ -1,9 +1,9 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "instagram": {
   "username": "twowordskids",
   "followers_count": 0,
-  "media_count": 20,
+  "media_count": 21,
   "posts": [
    {
     "id": "reel-hanukkah-ner",
@@ -253,8 +253,21 @@
     "permalink": "https://www.instagram.com/reel/DhTo815hA9V/",
     "likes": 0,
     "comments": 0,
-    "views": 4,
-    "reach": 4,
+    "views": 5,
+    "reach": 5,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   },
+   {
+    "id": "reel-guess-xmas-es-candle",
+    "type": "reel",
+    "posted": "2026-12-24",
+    "permalink": "https://www.instagram.com/reel/DhWODniu7Qc/",
+    "likes": 0,
+    "comments": 0,
+    "views": 0,
+    "reach": 0,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
