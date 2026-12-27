@@ -70,5 +70,11 @@
   "lang": "Spanish",
   "kind": "evergreen",
   "date": "2027-01-01"
+ },
+ {
+  "id": "guess-val-es-balloon",
+  "lang": "Spanish",
+  "kind": "seasonal",
+  "date": "2027-01-02"
  }
 ]
