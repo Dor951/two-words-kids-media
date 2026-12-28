@@ -76,5 +76,17 @@
   "lang": "Spanish",
   "kind": "seasonal",
   "date": "2027-01-02"
+ },
+ {
+  "id": "guess-he-star",
+  "lang": "Hebrew",
+  "kind": "evergreen",
+  "date": "2027-01-03"
+ },
+ {
+  "id": "guess-val-fr-bear",
+  "lang": "French",
+  "kind": "seasonal",
+  "date": "2027-01-04"
  }
 ]
