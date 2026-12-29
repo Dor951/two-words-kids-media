@@ -88,5 +88,11 @@
   "lang": "French",
   "kind": "seasonal",
   "date": "2027-01-04"
+ },
+ {
+  "id": "guess-es-star",
+  "lang": "Spanish",
+  "kind": "evergreen",
+  "date": "2027-01-05"
  }
 ]
