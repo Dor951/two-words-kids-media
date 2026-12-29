@@ -1,9 +1,9 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "instagram": {
   "username": "twowordskids",
   "followers_count": 0,
-  "media_count": 24,
+  "media_count": 25,
   "posts": [
    {
     "id": "reel-hanukkah-ner",
@@ -305,8 +305,21 @@
     "permalink": "https://www.instagram.com/reel/Dhd4r87zCQn/",
     "likes": 0,
     "comments": 0,
-    "views": 8,
-    "reach": 7,
+    "views": 10,
+    "reach": 8,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   },
+   {
+    "id": "reel-guess-es-square",
+    "type": "reel",
+    "posted": "2026-12-29",
+    "permalink": "https://www.instagram.com/reel/Dhg2DRixP79/",
+    "likes": 0,
+    "comments": 0,
+    "views": 4,
+    "reach": 4,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
@@ -375,7 +388,7 @@
    {
     "listing_id": 4602411005,
     "title": "Hebrew Flashcards for Toddlers, First Words in Hebrew and En",
-    "views": 7,
+    "views": 8,
     "favorites": 0
    },
    {
@@ -387,7 +400,7 @@
    {
     "listing_id": 4602434376,
     "title": "Spanish Flashcards for Toddlers, First Words in Spanish and ",
-    "views": 2,
+    "views": 3,
     "favorites": 0
    },
    {
