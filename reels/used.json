@@ -94,5 +94,11 @@
   "lang": "Spanish",
   "kind": "evergreen",
   "date": "2027-01-05"
+ },
+ {
+  "id": "guess-val-es-letter",
+  "lang": "Spanish",
+  "kind": "seasonal",
+  "date": "2027-01-06"
  }
 ]
