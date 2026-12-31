@@ -1,9 +1,9 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "instagram": {
   "username": "twowordskids",
   "followers_count": 0,
-  "media_count": 26,
+  "media_count": 27,
   "posts": [
    {
     "id": "reel-hanukkah-ner",
@@ -333,6 +333,19 @@
     "comments": 0,
     "views": 3,
     "reach": 2,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
+   },
+   {
+    "id": "reel-guess-es-triangle",
+    "type": "reel",
+    "posted": "2026-12-30",
+    "permalink": "https://www.instagram.com/reel/DhlwPi4t5Vt/",
+    "likes": 0,
+    "comments": 0,
+    "views": 12,
+    "reach": 9,
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
