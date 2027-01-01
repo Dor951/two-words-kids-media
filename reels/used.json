@@ -100,5 +100,11 @@
   "lang": "Spanish",
   "kind": "seasonal",
   "date": "2027-01-06"
+ },
+ {
+  "id": "guess-he-sun",
+  "lang": "Hebrew",
+  "kind": "evergreen",
+  "date": "2027-01-07"
  }
 ]
