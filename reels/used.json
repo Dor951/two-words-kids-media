@@ -106,5 +106,11 @@
   "lang": "Hebrew",
   "kind": "evergreen",
   "date": "2027-01-07"
+ },
+ {
+  "id": "guess-val-fr-flower",
+  "lang": "French",
+  "kind": "seasonal",
+  "date": "2027-01-08"
  }
 ]
