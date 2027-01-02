@@ -1,9 +1,9 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "instagram": {
   "username": "twowordskids",
   "followers_count": 0,
-  "media_count": 28,
+  "media_count": 29,
   "posts": [
    {
     "id": "reel-hanukkah-ner",
@@ -362,6 +362,19 @@
     "saved": 0,
     "shares": 0,
     "total_interactions": 0
+   },
+   {
+    "id": "reel-guess-es-heart",
+    "type": "reel",
+    "posted": "2027-01-01",
+    "permalink": "https://www.instagram.com/reel/Dhq5VHjgPGG/",
+    "likes": 0,
+    "comments": 0,
+    "views": 12,
+    "reach": 8,
+    "saved": 0,
+    "shares": 0,
+    "total_interactions": 0
    }
   ]
  },
@@ -373,25 +386,25 @@
    {
     "listing_id": 4644950630,
     "title": "Purim Activities for Kids, Hebrew English Printable Pack, Mi",
-    "views": 3,
+    "views": 4,
     "favorites": 0
    },
    {
     "listing_id": 4644958325,
     "title": "Spanish Valentine Cards for Kids Classroom, Bilingual Spanis",
-    "views": 3,
+    "views": 5,
     "favorites": 0
    },
    {
     "listing_id": 4644957545,
     "title": "French Valentines Day Activities for Kids, Bilingual French ",
-    "views": 3,
+    "views": 5,
     "favorites": 0
    },
    {
     "listing_id": 4644956625,
     "title": "Spanish Valentines Day Activities for Kids, Bilingual Spanis",
-    "views": 3,
+    "views": 5,
     "favorites": 0
    },
    {
@@ -427,7 +440,7 @@
    {
     "listing_id": 4602411005,
     "title": "Hebrew Flashcards for Toddlers, First Words in Hebrew and En",
-    "views": 8,
+    "views": 10,
     "favorites": 0
    },
    {
